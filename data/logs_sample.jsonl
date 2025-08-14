@@ -1,0 +1,8 @@
+{"ts": "2025-08-13T00:00:00Z", "svc": "deploy-svc", "level": "INFO", "latency_ms": 35, "status": 200}
+{"ts": "2025-08-13T00:00:01Z", "svc": "deploy-svc", "level": "INFO", "latency_ms": 42, "status": 200}
+{"ts": "2025-08-13T00:00:02Z", "svc": "deploy-svc", "level": "ERROR", "latency_ms": 500, "status": 500}
+{"ts": "2025-08-13T00:00:03Z", "svc": "deploy-svc", "level": "INFO", "latency_ms": 37, "status": 200}
+{"ts": "2025-08-13T00:00:04Z", "svc": "deploy-svc", "level": "INFO", "latency_ms": 39, "status": 200}
+{"ts": "2025-08-13T00:05:00Z", "svc": "deploy-svc", "level": "INFO", "latency_ms": 41, "status": 200}
+{"ts": "2025-08-13T00:05:01Z", "svc": "deploy-svc", "level": "INFO", "latency_ms": 38, "status": 200}
+{"ts": "2025-08-13T00:05:02Z", "svc": "deploy-svc", "level": "ERROR", "latency_ms": 700, "status": 500}
